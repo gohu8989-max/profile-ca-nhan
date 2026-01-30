@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Trang Cá Nhân</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-up {
+      animation: fadeUp 0.9s ease forwards;
+    }
+
+    .delay-1 { animation-delay: .2s; }
+    .delay-2 { animation-delay: .4s; }
+    .delay-3 { animation-delay: .6s; }
+
+    .glass {
+      backdrop-filter: blur(14px);
+      background: rgba(255,255,255,0.65);
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-sky-100 via-blue-100 to-white text-gray-700">
+
+<!-- Decorative blobs -->
+<div class="fixed -top-24 -left-24 w-96 h-96 bg-blue-400/30 rounded-full blur-3xl"></div>
+<div class="fixed bottom-0 right-0 w-96 h-96 bg-sky-300/30 rounded-full blur-3xl"></div>
+
+<!-- Main -->
+<div class="relative max-w-5xl mx-auto px-4 py-16">
+
+  <!-- HEADER -->
+  <div class="glass rounded-3xl p-8 md:p-12 shadow-xl fade-up">
+    <div class="flex flex-col md:flex-row items-center gap-8">
+      
+      <!-- Avatar -->
+     <div class="w-40 h-40 rounded-full p-1 bg-gradient-to-br from-blue-500 to-sky-400 shadow-lg">
+  <img 
+    src="./z7349638581143_1d00da36b95f1e90b2e025cbbab218a8.jpg" 
+    alt="Ảnh cá nhân"
+    class="w-full h-full object-cover rounded-full bg-white"
+  >
+</div>
+
+      
+
+      <!-- Intro -->
+      <div class="text-center md:text-left">
+        <h1 class="font-bold text-blue-700 mb-3 
+           text-2xl sm:text-3xl md:text-5xl 
+           whitespace-nowrap overflow-hidden text-ellipsis">
+  hello, mình là 
+  <span class="text-sky-500">TRẦN HOÀNG PHÚC</span>
+</h1>
+
+
+        <p >
+          Một người yêu công nghệ, thích sáng tạo và luôn tò mò về thế giới xung quanh 🌍
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT ME -->
+  <div class="mt-12 glass rounded-3xl p-8 fade-up delay-1">
+    <h2 class="text-2xl font-semibold text-blue-600 mb-4">
+      ✨ Một chút về mình
+    </h2>
+    <p class="leading-relaxed text-gray-700">
+      Mình là người khá hướng nội nhưng cởi mở khi nói về những điều mình thích.
+      Mình thích học hỏi cái mới, đặc biệt là công nghệ, thiết kế giao diện
+      và những thứ giúp cuộc sống trở nên tiện lợi hơn.
+      <br><br>
+      Với mình, làm ra một sản phẩm đẹp và hữu ích mang lại cảm giác rất “đã”.
+    </p>
+  </div>
+
+  <!-- HOBBIES -->
+  <div class="mt-12 fade-up delay-2">
+    <h2 class="text-2xl font-semibold text-blue-600 mb-6">
+      💙 Những điều mình thích
+    </h2>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+        💻 <span class="font-medium">Lập trình</span>
+        <p class="text-sm mt-2 text-gray-600">Tạo website, app nhỏ xinh</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+        🎨 <span class="font-medium">Thiết kế</span>
+        <p class="text-sm mt-2 text-gray-600">UI gọn gàng, dễ dùng</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+        🎧 <span class="font-medium">Nghe nhạc</span>
+        <p class="text-sm mt-2 text-gray-600">Nhất là lúc cần tập trung</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+        📖 <span class="font-medium">Đọc & xem blog</span>
+        <p class="text-sm mt-2 text-gray-600">Công nghệ & cuộc sống</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+        ☕ <span class="font-medium">Ngồi yên suy nghĩ</span>
+        <p class="text-sm mt-2 text-gray-600">Ý tưởng hay đến lúc này</p>
+      </div>
+    </div>
+  </div>
+<!-- SKILLS -->
+<div class="mt-12 fade-up delay-2">
+  <h2 class="text-2xl font-semibold text-blue-600 mb-6">
+    🚀 Những kỹ năng mình đang có
+  </h2>
+
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+    <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+      💻 <span class="font-medium">Web Frontend</span>
+      <p class="text-sm mt-2 text-gray-600">
+        HTML, CSS, Tailwind, JavaScript
+      </p>
+    </div>
+
+    <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+      ⚙️ <span class="font-medium">Backend cơ bản</span>
+      <p class="text-sm mt-2 text-gray-600">
+        PHP, MySQL, xử lý form & dữ liệu
+      </p>
+    </div>
+
+    <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+      🎨 <span class="font-medium">UI / UX</span>
+      <p class="text-sm mt-2 text-gray-600">
+        Thiết kế giao diện đơn giản, dễ dùng
+      </p>
+    </div>
+
+    <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+      🧠 <span class="font-medium">Tư duy logic</span>
+      <p class="text-sm mt-2 text-gray-600">
+        Phân tích vấn đề, tìm cách giải quyết
+      </p>
+    </div>
+
+    <div class="glass rounded-2xl p-6 hover:scale-105 transition">
+      🤝 <span class="font-medium">Làm việc nhóm</span>
+      <p class="text-sm mt-2 text-gray-600">
+        Giao tiếp, tiếp thu góp ý
+      </p>
+    </div>
+  </div>
+</div>
+<!-- DESIRED POSITION -->
+<div class="mt-14 glass rounded-3xl p-8 fade-up delay-3">
+  <h2 class="text-2xl font-semibold text-blue-600 mb-4">
+    🎯 Vị trí mình mong muốn trong tương lai
+  </h2>
+
+  <p class="text-gray-700 leading-relaxed text-lg">
+    Trong tương lai, mình mong muốn được làm việc ở vị trí
+    <span class="text-sky-500 font-semibold">Web Developer / Frontend Developer</span>,
+    nơi mình có thể vận dụng kiến thức đã học để xây dựng các sản phẩm
+    thân thiện với người dùng và có giá trị thực tế.
+  </p>
+
+  <p class="text-gray-600 mt-4">
+    Mình ưu tiên môi trường:
+    <br>• Có người hướng dẫn, học hỏi được nhiều  
+    <br>• Làm việc nhóm tích cực  
+    <br>• Có lộ trình phát triển rõ ràng
+  </p>
+</div>
+
+  <!-- QUOTE -->
+  <div class="mt-14 glass rounded-3xl p-8 text-center fade-up delay-3">
+    <p class="text-xl italic text-blue-600">
+      “Không cần giỏi nhất, chỉ cần mỗi ngày tốt hơn một chút.”
+    </p>
+  </div>
+<!-- FUTURE GOALS -->
+<div class="mt-14 fade-up delay-3">
+  <h2 class="text-2xl font-semibold text-blue-600 mb-6">
+    🌱 Nguyện vọng & định hướng phát triển
+  </h2>
+
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="glass rounded-2xl p-6">
+      <h3 class="font-medium text-blue-500 mb-2">
+        🔹 Ngắn hạn
+      </h3>
+      <p class="text-gray-600">
+        Củng cố kiến thức lập trình web, hoàn thiện kỹ năng frontend,
+        tham gia các dự án nhỏ để tích lũy kinh nghiệm thực tế.
+      </p>
+    </div>
+
+    <div class="glass rounded-2xl p-6">
+      <h3 class="font-medium text-blue-500 mb-2">
+        🔹 Dài hạn
+      </h3>
+      <p class="text-gray-600">
+        Trở thành một lập trình viên web vững vàng,
+        có khả năng xây dựng hệ thống hoàn chỉnh
+        và đóng góp giá trị cho sản phẩm, doanh nghiệp.
+      </p>
+    </div>
+  </div>
+</div>
+
+  <!-- CONTACT -->
+  <div class="mt-12 text-center fade-up delay-3">
+    <h2 class="text-2xl font-semibold text-blue-600 mb-4">
+      🌐 Kết nối với mình
+    </h2>
+
+    <div class="flex justify-center gap-6">
+      <a href="#" class="px-6 py-3 rounded-full bg-gradient-to-r from-blue-500 to-sky-400 text-white shadow-lg hover:opacity-90 transition">
+        Facebook
+      </a>
+      <a href="#" class="px-6 py-3 rounded-full bg-white text-blue-600 border border-blue-200 shadow hover:bg-blue-50 transition">
+        GitHub
+      </a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <p class="text-center text-sm text-gray-500 mt-12">
+    © 2026 • Trang cá nhân của mình 💙
+  </p>
+
+</div>
+
+</body>
+</html>

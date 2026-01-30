@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# QUAN TRỌNG NHẤT
+RewriteBase /bds/public/
+
+# Nếu là file hoặc thư mục thật thì bỏ qua
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Tất cả request còn lại đẩy về index.php
+RewriteRule ^ index.php [L]
